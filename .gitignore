@@ -1,0 +1,14 @@
+# Локальная конфигурация и секреты
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Редакторы
+.vscode/
+.idea/
